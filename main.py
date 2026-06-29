@@ -19,7 +19,7 @@ courses = [
     }
 ]
 
-@app.get('\health')
+@app.get('/health')
 
 def get_health():
     return {
@@ -27,7 +27,7 @@ def get_health():
     }
 
 
-@app.get('\courses')
+@app.get('/courses')
 def get_courses():
     return courses
 
